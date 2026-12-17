@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>ورقة عمل: وسوم HTML · مادة تطوير مواقع الويب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar" id="bar" hidden>
+  <div class="bar-in">
+    <div class="brand"><span class="logo">&lt;/&gt;</span><div class="who"><b id="whoName"></b><span id="whoClass"></span></div></div>
+    <nav class="steps" id="steps" aria-label="صفحات ورقة العمل"></nav>
+  </div>
+  <div class="save-row"><div class="save" id="save" aria-live="polite"></div></div>
+</header>
+
+<main id="main">
+  <section class="screen" id="s-login">
+    <div class="login">
+      <div class="login-art" aria-hidden="true">
+        <div class="win py">
+          <div class="win-bar"><i></i><i></i><i></i><span>index.html</span></div>
+<pre><span class="tk-c">&lt;!DOCTYPE html&gt;</span>
+<span class="tk-k">&lt;html</span> <span class="tk-f">lang</span>=<span class="tk-s">"ar"</span> <span class="tk-f">dir</span>=<span class="tk-s">"rtl"</span><span class="tk-k">&gt;</span>
+  <span class="tk-k">&lt;head&gt;</span>
+    <span class="tk-k">&lt;meta</span> <span class="tk-f">charset</span>=<span class="tk-s">"UTF-8"</span><span class="tk-k">&gt;</span>
+    <span class="tk-k">&lt;title&gt;</span>Badia Star<span class="tk-k">&lt;/title&gt;</span>
+  <span class="tk-k">&lt;/head&gt;</span>
+  <span class="tk-k">&lt;body&gt;</span>
+    <span class="tk-k">&lt;header&gt;</span>…<span class="tk-k">&lt;/header&gt;</span>
+    <span class="tk-k">&lt;main&gt;</span>…<span class="tk-k">&lt;/main&gt;</span>
+  <span class="tk-k">&lt;/body&gt;</span>
+<span class="tk-k">&lt;/html&gt;</span></pre>
+        </div>
+      </div>
+      <div class="card login-card">
+        <div class="kicker">مادة تطوير مواقع الويب <span class="term">Website Development</span></div>
+        <h1>ورقة عمل: وسوم HTML</h1>
+        <p class="tagline"><span class="tag">Worksheet</span> ابحثي عن كل وسم: ماذا يفعل؟ ومتى نستخدمه؟ ثم اختاري الوسم المناسب، واكتشفي الأخطاء في كود.</p>
+        <form id="loginForm" autocomplete="off" novalidate>
+          <label>الاسم الثلاثي<input id="fName" required maxlength="60" placeholder="مثال: سارة محمد علي"></label>
+          <div class="row2">
+            <label>الصف<select id="fGrade" required><option value="">اختاري</option><option>العاشر</option><option>الحادي عشر</option><option>الثاني عشر</option></select></label>
+            <label>الشعبة<select id="fSection" required><option value="">اختاري</option><option>أ</option><option>ب</option><option>ج</option><option>د</option><option>هـ</option><option>و</option></select></label>
+          </div>
+          <label>رمزك السري (4 أرقام)<input id="fPin" required inputmode="numeric" pattern="\d{4}" maxlength="4" placeholder="••••" class="pin"></label>
+          <p class="hint">أول مرة: اختاري أي 4 أرقام وتذكّريها. ستحتاجينها لتكملي الحل من جهاز آخر بنفس الاسم والصف والشعبة.</p>
+          <p class="err" id="loginErr" hidden></p>
+          <button type="submit" class="primary big" id="loginBtn">ابدئي / تابعي الحل</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="s-intro" hidden></section>
+  <section class="screen" id="s-part" hidden></section>
+  <section class="screen" id="s-review" hidden></section>
+  <section class="screen" id="s-done" hidden></section>
+</main>
+
+<footer class="site-foot"><span class="logo">&lt;/&gt;</span> © <span id="year">2026</span> Sanaa Albanna. All rights reserved.</footer>
+
+<div id="print"></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="config.js"></script>
+<script src="tags.js"></script>
+<script src="pages.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
